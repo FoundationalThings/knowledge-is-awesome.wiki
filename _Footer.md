@@ -1,0 +1,1 @@
+Thanks for visiting the **Knowledge is Awesome** wiki, brought to you by the folks at **_Foundational Things_**.
