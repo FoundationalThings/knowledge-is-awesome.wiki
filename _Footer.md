@@ -1,1 +1,3 @@
-Thanks for visiting the **Knowledge is Awesome** wiki, brought to you by the folks at **_Foundational Things_**.
+Thanks for visiting the **Knowledge is Awesome** wiki, brought to you by the good folks at **_Foundational Things_**.
+
+Knowledge is Awesome © 2025 by Foundational Things (Donna J. Harris) is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC icon" width="22px" height="22px"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY icon" width="22px" height="22px">
