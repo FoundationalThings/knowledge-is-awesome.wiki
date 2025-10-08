@@ -69,3 +69,81 @@ android {
 ✅ `applicationId` defines your installable app identifier
 
 🚫 No package attribute needed in `AndroidManifest.xml`
+
+
+## Steps to Safely Rename Your Android Package
+1. Update `namespace` and `applicationId`
+
+Edit `android/app/build.gradle` (the `Module: app` file in Android Studio’s Gradle Scripts section).
+
+2. Rename the Java/Kotlin folder path
+
+From:
+```
+android/app/src/main/java/com/appname/
+```
+
+To:
+```
+android/app/src/main/java/com/foundationalthings/appname/
+```
+
+Then update the top line of each file (e.g. `MainActivity.java`, `MainApplication.java`):
+```
+package com.foundationalthings.appname;
+```
+
+3. Verify the Manifest
+
+In `android/app/src/main/AndroidManifest.xml`:
+
+Top-level tag should not include a package attribute.
+
+Update any component references if they use full paths:
+```
+android:name=".MainApplication"
+```
+
+or
+
+```
+android:name="com.foundationalthings.appname.MainApplication"
+```
+
+4. Clean all generated code and caches
+
+Remove all traces of the old namespace:
+```
+cd android
+./gradlew clean
+rm -rf app/build
+rm -rf .gradle
+cd ..
+```
+
+Optional (recommended):
+```
+npx react-native-clean-project
+```
+
+Then rebuild fresh:
+
+```
+npx react-native run-android
+```
+
+If you had the app installed before, uninstall it first:
+
+```
+adb uninstall com.appname
+```
+
+5. Verify new namespace
+
+Check that everything references the new identifier:
+
+```
+grep -R "com.appname" android/app/build
+```
+
+Should return no results.
