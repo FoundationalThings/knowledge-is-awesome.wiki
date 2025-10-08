@@ -40,9 +40,9 @@ to reflect the project’s brand and structure consistently.
 ## Key Concepts
 Term | What It Means | Affects | Notes
 -- | -- | -- | --
-`namespace` | Internal code namespace (for generated classes, resources, etc.) | Java/Kotlin source code | Introduced in AGP 7+, required in AGP 8+
-`applicationId` | External identifier Android uses for install, update, and Play Store | Installed package name | Can be different from namespace
-package attribute (in manifest) | Used to be the same as namespace | `AndroidManifest.xml` | Deprecated in AGP 8+ — now inferred automatically
+`namespace` | Internal code `namespace` (for generated classes, resources, etc.) | Java/Kotlin source code | Introduced in AGP 7+, required in AGP 8+
+`applicationId` | External identifier Android uses for install, update, and Play Store | Installed package name | Can be different from `namespace`
+package attribute (in manifest) | Used to be the same as `namespace` | `AndroidManifest.xml` | Deprecated in AGP 8+ — now inferred automatically
 
 
 ## Modern Standard (AGP 8+)
