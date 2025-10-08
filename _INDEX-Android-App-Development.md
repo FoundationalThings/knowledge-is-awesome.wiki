@@ -1,0 +1,1 @@
+[Working with Android namespace and applicationId](https://github.com/FoundationalThings/knowledge-is-awesome/wiki/Working-with-Android-namespace-and-applicationId)
