@@ -1,0 +1,5 @@
+This is a sidebar.
+
+It was created by naming a new page with `_Sidebar`
+
+There appears to only be one sidebar. You cannot name sidebars. (I tried adding something after `_Sidebar` and it made absolutely no difference.
