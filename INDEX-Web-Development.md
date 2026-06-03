@@ -1,1 +1,1 @@
-Link to Favicon Page?
+[Creating-a-complete-set-of-favicon-assets](https://github.com/FoundationalThings/knowledge-is-awesome/wiki/Creating-a-complete-set-of-favicon-assets)
